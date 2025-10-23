@@ -1,0 +1,5 @@
+{
+  "name": "HIV Risk Prediction",
+  "description": "An interactive web application that assesses HIV risk level based on user-provided information using the Gemini API. Users can input their data via text or file upload to receive a risk prediction, score, and explanation.",
+  "requestFramePermissions": []
+}
